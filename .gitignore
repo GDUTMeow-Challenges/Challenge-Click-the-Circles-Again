@@ -1,0 +1,6 @@
+__pycache__
+.DS_Store
+attachments/*.jpg
+attachments/*.mp3
+attachments/*.png
+attachments/*.osu
